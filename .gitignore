@@ -1,0 +1,33 @@
+# C and CMake build artifacts
+build/
+build-*/
+debug/
+release/
+bin/
+obj/
+out/
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+*.exe
+a.out
+*.out
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+compile_commands.json
+Makefile
+cmake_install.cmake
+install_manifest.txt
+
+# Shell script backup and temp files
+*.sh~
+*.sh.bak
+*.sh.tmp
+
+# VS Code workspace settings
+.vscode/**
